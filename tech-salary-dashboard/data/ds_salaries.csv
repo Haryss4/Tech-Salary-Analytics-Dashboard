@@ -1,0 +1,13 @@
+work_year,experience_level,employment_type,job_title,salary_in_usd,employee_residence,company_location,company_size
+2024,SE,FT,Data Scientist,150000,US,US,M
+2024,MI,FT,Backend Developer,95000,ID,ID,L
+2024,SE,FT,Machine Learning Engineer,180000,US,US,L
+2024,EN,FT,Data Analyst,60000,ID,ID,S
+2023,SE,FT,Data Architect,165000,US,US,M
+2023,MI,FT,Data Scientist,110000,SG,SG,M
+2023,EN,FT,Frontend Developer,50000,ID,ID,S
+2024,SE,FT,Data Engineer,140000,US,US,L
+2024,MI,FT,Data Engineer,88000,SG,SG,M
+2023,EX,FT,Data Science Manager,210000,US,US,L
+2024,EN,FT,Backend Developer,45000,ID,ID,M
+2024,SE,FT,DevOps Engineer,135000,US,US,M
